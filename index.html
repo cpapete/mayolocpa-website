@@ -189,13 +189,13 @@ nav.main{align-items:center}nav.main>a,.dd>a{display:block;line-height:1.5}.dd{p
   <img class="av" src="team/peter-mayolo.jpg" alt="Peter J. Mayolo, CPA" width="200" height="200">
   <div>
    <h2>Peter J. Mayolo, CPA</h2>
-   <div class="ttl" style="color:var(--blue);font-weight:600;margin-bottom:10px">Managing member</div>
+   <div class="ttl" style="color:var(--blue);font-weight:600;margin-bottom:10px">Managing Member</div>
    <p>Pete leads the firm's tax and business advisory work for small and mid-sized businesses throughout southwestern Pennsylvania. He believes the best advice comes from knowing a client's business personally, and he has built the firm around modern, secure technology so clients spend less time on paperwork and more time running their companies.</p>
    <p>Pete is a member of the American Institute of CPAs and the Pennsylvania Institute of CPAs.</p>
   </div>
  </div>
  <h2 style="margin-top:44px">Our team</h2>
- <p class="note">Names and photos come from our previous website. Titles and short bios still to add before launch.</p>
+ <p class="note">Short bios and a photo for Nicole still to add before launch.</p>
  <div class="team" id="team"></div>
 </div></div>
 </section>
@@ -429,7 +429,7 @@ const ind=[
 document.getElementById('indChips').innerHTML=ind.map(i=>`<a href="#industries">${i[0].replace('&','&amp;')}</a>`).join('');
 document.getElementById('indList').innerHTML=ind.map(i=>`<div><h3>${i[0].replace('&','&amp;')}</h3><p>${i[1]}</p></div>`).join('');
 
-const team=[["Mary Daniels","","mary-daniels"],["Jodi Hall","","jodi-hall"],["Susan Coleman","","susan-coleman"],["Sharon Rhodes","","sharon-rhodes"],["Janet Galik","","janet-galik"],["Nicole Kelley","Bookkeeper &amp; Payroll Manager",""]];
+const team=[["Mary Daniels","Accountant","mary-daniels"],["Jodi Hall","Accountant","jodi-hall"],["Susan Coleman","Tax Bookkeeper","susan-coleman"],["Nicole Kelley","Bookkeeper &amp; Payroll Manager",""]];
 document.getElementById('team').innerHTML=team.map(([n,t,img])=>`<div class="card">${img?`<img class="av" src="team/${img}.jpg" alt="${n}" width="72" height="72" loading="lazy">`:`<div class="av" aria-hidden="true">${n.split(' ').map(w=>w[0]).join('')}</div>`}<div><h3>${n}</h3><div class="ttl">${t||'Title to add'}</div></div></div>`).join('')+
  `<div class="card"><div class="av">CPA</div><div><h3>This could be you</h3><div class="ttl">Certified Public Accountant</div><p><a href="#careers">See the opening</a></p></div></div>`;
 
