@@ -176,7 +176,7 @@ nav.main{align-items:center}nav.main>a,.dd>a{display:block;line-height:1.5}.dd{p
 <style>
 .team{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:24px}
 .card{border:2px solid var(--line);border-radius:16px;padding:22px;display:grid;grid-template-columns:72px 1fr;gap:16px;align-items:start}
-.av{width:72px;height:72px;border-radius:50%;background:var(--tint);display:grid;place-items:center;font-weight:800;font-size:24px;color:var(--blue)}
+.av{width:72px;height:72px;border-radius:50%;object-fit:cover;background:var(--tint);display:grid;place-items:center;font-weight:800;font-size:24px;color:var(--blue)}
 .card p{font-size:15px;color:var(--soft);margin:0}.card .ttl{color:var(--blue);font-weight:600;font-size:14.5px;margin-bottom:6px}
 .blank{border-style:dashed}.note{font-size:13.5px;color:var(--soft)}
 .lead{display:grid;grid-template-columns:200px minmax(0,1fr);gap:28px;align-items:start;background:var(--tint);border-radius:18px;padding:28px}
@@ -186,7 +186,7 @@ nav.main{align-items:center}nav.main>a,.dd>a{display:block;line-height:1.5}.dd{p
 <div class="band ph"><div class="wrap"><h1>Who we are</h1><p>A Uniontown CPA firm that builds real relationships, not just transactions.</p></div></div>
 <div class="band"><div class="wrap">
  <div class="lead">
-  <div class="av" aria-label="Photo to come">PM</div>
+  <img class="av" src="team/peter-mayolo.jpg" alt="Peter J. Mayolo, CPA" width="200" height="200">
   <div>
    <h2>Peter J. Mayolo, CPA</h2>
    <div class="ttl" style="color:var(--blue);font-weight:600;margin-bottom:10px">Managing member</div>
@@ -195,7 +195,7 @@ nav.main{align-items:center}nav.main>a,.dd>a{display:block;line-height:1.5}.dd{p
   </div>
  </div>
  <h2 style="margin-top:44px">Our team</h2>
- <p class="note">Names, titles, bios and photos for each team member are blanks to fill in before launch.</p>
+ <p class="note">Names and photos come from our previous website. Titles and short bios still to add before launch.</p>
  <div class="team" id="team"></div>
 </div></div>
 </section>
@@ -429,8 +429,8 @@ const ind=[
 document.getElementById('indChips').innerHTML=ind.map(i=>`<a href="#industries">${i[0].replace('&','&amp;')}</a>`).join('');
 document.getElementById('indList').innerHTML=ind.map(i=>`<div><h3>${i[0].replace('&','&amp;')}</h3><p>${i[1]}</p></div>`).join('');
 
-const team=[["Accountant"],["Accountant"],["Bookkeeper"],["Bookkeeper"],["Bookkeeper"]];
-document.getElementById('team').innerHTML=team.map(t=>`<div class="card blank"><div class="av">+</div><div><h3>Name to add</h3><div class="ttl">${t[0]}</div><p>Short bio and photo to add.</p></div></div>`).join('')+
+const team=[["Mary Daniels","","mary-daniels"],["Jodi Hall","","jodi-hall"],["Susan Coleman","","susan-coleman"],["Sharon Rhodes","","sharon-rhodes"],["Janet Galik","","janet-galik"],["Nicole Kelley","Bookkeeper &amp; Payroll Manager",""]];
+document.getElementById('team').innerHTML=team.map(([n,t,img])=>`<div class="card">${img?`<img class="av" src="team/${img}.jpg" alt="${n}" width="72" height="72" loading="lazy">`:`<div class="av" aria-hidden="true">${n.split(' ').map(w=>w[0]).join('')}</div>`}<div><h3>${n}</h3><div class="ttl">${t||'Title to add'}</div></div></div>`).join('')+
  `<div class="card"><div class="av">CPA</div><div><h3>This could be you</h3><div class="ttl">Certified Public Accountant</div><p><a href="#careers">See the opening</a></p></div></div>`;
 
 document.getElementById('clientLinks').innerHTML=client.map(c=>`<a href="${c[2]}" target="_blank" rel="noopener" class="${c[3]?'main':''}"><b>${c[0]}</b><span>${c[1]}</span></a>`).join('');
