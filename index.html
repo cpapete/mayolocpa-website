@@ -27,7 +27,6 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 
 <style>
 .skip{position:absolute;left:8px;top:-60px;z-index:20;background:#08386f;color:#fff;padding:12px 16px;border-radius:8px;font-weight:600}.skip:focus{top:8px}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.draft{background:#fff4c2;color:#3b3000;font-size:14px;padding:8px max(5vw,16px);text-align:center}
 header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
 .bar{display:flex;align-items:center;gap:16px;justify-content:space-between;padding:12px max(5vw,16px);max-width:1340px;margin:0 auto}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:18px;line-height:1.1}
@@ -43,7 +42,6 @@ nav.main{align-items:center}nav.main>a,.dd>a{display:block;line-height:1.5}.dd{p
 @media(max-width:1020px){.bar{flex-wrap:wrap}.acts-top{margin-left:auto}}@media(max-width:520px){.acts-top .btn{padding:0 12px;font-size:13px}}
 </style>
 <a class="skip" href="#main" id="skip">Skip to main content</a>
-<div class="draft">Draft for internal review: copy and claims need CPA review before this site goes live.</div>
 <header>
  <div class="bar">
   <a class="logo" href="#home"><img class="brand" alt="Your Business Advisors, Mayolo &amp; Associates LLC" width="571" height="87" src="logo.svg"></a>
@@ -176,7 +174,7 @@ nav.main{align-items:center}nav.main>a,.dd>a{display:block;line-height:1.5}.dd{p
 <style>
 .team{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:24px}
 .card{border:2px solid var(--line);border-radius:16px;padding:22px;display:grid;grid-template-columns:72px 1fr;gap:16px;align-items:start}
-.av{width:72px;height:72px;border-radius:50%;background:var(--tint);display:grid;place-items:center;font-weight:800;font-size:24px;color:var(--blue)}
+.av{width:72px;height:72px;border-radius:50%;object-fit:cover;background:var(--tint);display:grid;place-items:center;font-weight:800;font-size:24px;color:var(--blue)}
 .card p{font-size:15px;color:var(--soft);margin:0}.card .ttl{color:var(--blue);font-weight:600;font-size:14.5px;margin-bottom:6px}
 .blank{border-style:dashed}.note{font-size:13.5px;color:var(--soft)}
 .lead{display:grid;grid-template-columns:200px minmax(0,1fr);gap:28px;align-items:start;background:var(--tint);border-radius:18px;padding:28px}
@@ -186,16 +184,16 @@ nav.main{align-items:center}nav.main>a,.dd>a{display:block;line-height:1.5}.dd{p
 <div class="band ph"><div class="wrap"><h1>Who we are</h1><p>A Uniontown CPA firm that builds real relationships, not just transactions.</p></div></div>
 <div class="band"><div class="wrap">
  <div class="lead">
-  <div class="av" aria-label="Photo to come">PM</div>
+  <img class="av" src="team/peter-mayolo.jpg" alt="Peter J. Mayolo, CPA" width="200" height="200">
   <div>
    <h2>Peter J. Mayolo, CPA</h2>
-   <div class="ttl" style="color:var(--blue);font-weight:600;margin-bottom:10px">Managing member</div>
+   <div class="ttl" style="color:var(--blue);font-weight:600;margin-bottom:10px">Managing Member</div>
    <p>Pete leads the firm's tax and business advisory work for small and mid-sized businesses throughout southwestern Pennsylvania. He believes the best advice comes from knowing a client's business personally, and he has built the firm around modern, secure technology so clients spend less time on paperwork and more time running their companies.</p>
    <p>Pete is a member of the American Institute of CPAs and the Pennsylvania Institute of CPAs.</p>
   </div>
  </div>
  <h2 style="margin-top:44px">Our team</h2>
- <p class="note">Names, titles, bios and photos for each team member are blanks to fill in before launch.</p>
+ <p class="note">Short bios can be added before launch.</p>
  <div class="team" id="team"></div>
 </div></div>
 </section>
@@ -208,32 +206,36 @@ nav.main{align-items:center}nav.main>a,.dd>a{display:block;line-height:1.5}.dd{p
  <div class="job">
   <h2>Certified Public Accountant</h2>
   <div class="meta"><span>Full time</span><span>Uniontown, PA</span><span>Salary range: Based on qualifications</span></div>
-  <h3>What you'll do</h3>
-  <ul>
-   <li>Prepare and review individual, business and payroll tax filings</li>
-   <li>Lead tax planning and advisory conversations with business owners</li>
-   <li>Review bookkeeping and payroll work prepared by our team</li>
-   <li>Help shape firm processes as we grow, including quality management</li>
-  </ul>
   <h3>What we're looking for</h3>
+  <p>We're looking for a CPA who wants to be part of something bigger than traditional tax preparation. The ideal candidate is someone who:</p>
   <ul>
-   <li>Active Pennsylvania CPA license, or eligible for one</li>
-   <li>Experience with small and mid-sized business clients</li>
-   <li>Comfort with cloud tools such as UltraTax CS, TaxDome and QuickBooks Online</li>
-   <li>Clear, friendly communication with clients and teammates</li>
+   <li>Has an active Pennsylvania CPA license, or is eligible for one.</li>
+   <li>Enjoys working directly with business owners and helping them succeed.</li>
+   <li>Has a strong foundation in federal and Pennsylvania taxation.</li>
+   <li>Is interested in tax planning, business advisory services, and financial consulting.</li>
+   <li>Embraces technology, automation, and artificial intelligence.</li>
+   <li>Demonstrates initiative, sound judgment, and independent problem-solving abilities.</li>
+   <li>Takes ownership of client relationships and professional responsibilities.</li>
+   <li>Works collaboratively with accountants, bookkeepers, and administrative professionals.</li>
+   <li>Values continuous learning and professional development.</li>
+   <li>Has the ambition and potential to grow into a leadership role within the firm.</li>
+   <li>Is interested in helping shape the future of an established CPA practice.</li>
   </ul>
+  <p>We're especially interested in a CPA who sees an opportunity to grow professionally while helping us build the next generation of our firm.</p>
   <h3>How to apply</h3>
-  <p>Call our office at (724) 439-3455 or send your résumé to the careers email address (to be added).</p>
+  <p>Call our office at (724) 439-3455 or email your résumé to <a href="mailto:pmayolo@mayolocpa.com">pmayolo@mayolocpa.com</a>.</p>
   <div class="warn">Please don't include your Social Security number, date of birth or bank details in your application. We'll never ask for them before an offer.</div>
  </div>
  <div>
   <h2>Why work here</h2>
+  <p>At Mayolo &amp; Associates LLC, we believe a successful accounting career should provide professional satisfaction, meaningful relationships, and opportunities for personal growth.</p>
   <div class="steps">
-   <div><i>✓</i><p><b>A path forward.</b> A small firm means real responsibility and room to grow into leadership.</p></div>
-   <div><i>✓</i><p><b>Modern tools.</b> We invest in cloud software and AI-assisted research so you spend your time on judgment, not data entry.</p></div>
-   <div><i>✓</i><p><b>Local clients you'll know.</b> Work with business owners in your own community.</p></div>
+   <div><i>✓</i><p><b>Know your clients.</b> Our firm offers something increasingly difficult to find in public accounting: the opportunity to know your clients personally and see the difference your advice makes in their businesses.</p></div>
+   <div><i>✓</i><p><b>A voice in the firm.</b> As part of a smaller professional team, you'll have the opportunity to work closely with firm leadership, contribute ideas, expand your responsibilities, and help determine how we serve our clients.</p></div>
+   <div><i>✓</i><p><b>Modern technology.</b> We're committed to modernizing the way accounting services are delivered through cloud-based accounting platforms, artificial intelligence, workflow automation, and advanced tax research tools. Our technology environment includes Thomson Reuters, Microsoft 365, QuickBooks Online, TaxDome, and emerging AI-powered solutions.</p></div>
+   <div><i>✓</i><p><b>Shared values.</b> We value professional integrity, sound business judgment, innovation, and long-term relationships.</p></div>
   </div>
-  <p class="note" style="margin-top:18px">Benefits, schedule and flexibility details to be added.</p>
+  <p style="margin-top:18px">We're looking for a CPA who wants to do more than prepare returns. We want someone who is excited about using technology to improve efficiency, deliver better client advice, and help build the accounting firm of tomorrow: someone who wants to be an important part of a firm's future, not simply another employee in a large organization.</p>
  </div>
 </div></div>
 </section>
@@ -256,15 +258,19 @@ nav.main{align-items:center}nav.main>a,.dd>a{display:block;line-height:1.5}.dd{p
 <style>.nhp{background:var(--tint)}.forms{display:grid;gap:12px;margin-top:20px}.forms a,.forms div.f{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 16px;align-items:center;background:var(--bg);border:2px solid var(--line);border-radius:14px;padding:18px 20px;text-decoration:none}.forms a:hover{border-color:var(--blue)}.forms b{font-size:17.5px}.forms span{grid-column:1;color:var(--soft);font-size:15px}.forms em{grid-row:1/3;grid-column:2;font-style:normal;font-weight:600;color:var(--blue);white-space:nowrap}.forms .f em{color:var(--soft)}.secnote{margin-top:20px;background:var(--bg);border-left:4px solid var(--blue);border-radius:8px;padding:16px 18px;font-size:15.5px}@media(max-width:520px){.forms a,.forms div.f{grid-template-columns:1fr}.forms em{grid-row:auto;grid-column:1}}</style>
 <div class="band nhp"><div class="wrap">
  <h2>New Hire Packet</h2>
- <p>Everything a new employee completes on day one. The W-4 and I-9 are the official fillable government forms; you can type into them on a computer and then print or save.</p>
+ <p>Everything a new employee completes on day one, combined in one fillable PDF.</p>
  <div class="forms">
-  <a href="https://www.irs.gov/pub/irs-pdf/fw4.pdf" target="_blank" rel="noopener"><b>Form W-4, Employee's Withholding Certificate</b><span>IRS fillable PDF. This link always opens the current year's form.</span><em>Open form ↗</em></a>
-  <a href="https://uscis.gov/I-9" target="_blank" rel="noopener"><b>Form I-9, Employment Eligibility Verification</b><span>USCIS fillable PDF, edition 01/20/25 (expires 05/31/2027). Download it from the USCIS page.</span><em>Open form ↗</em></a>
-  <div class="f"><b>Residency Certification Form</b><span>Pennsylvania local earned income tax residency form. File to be added from the current packet.</span><em>Coming soon</em></div>
-  <div class="f"><b>Direct Deposit Authorization</b><span>File to be added from the current packet.</span><em>Coming soon</em></div>
-  <div class="f"><b>Employee Portal Setup Information</b><span>File to be added from the current packet.</span><em>Coming soon</em></div>
+  <a href="forms/new-hire-packet.pdf" target="_blank" rel="noopener"><b>New Hire Packet (fillable PDF)</b><span>2027 Form W-4 (page 1), Form I-9 (edition 01/20/25), Residency Certification Form, Direct Deposit Authorization, and Employee Portal Setup Information. Every form can be typed into on a computer. Save it, then print, sign and return all forms.</span><em>Open PDF ↗</em></a>
  </div>
+ <p class="note" style="margin-top:12px">Need the W-4 instructions and worksheets? See the <a href="https://www.irs.gov/forms-pubs/about-form-w-4" target="_blank" rel="noopener">IRS Form W-4 page</a>. Form I-9 instructions are on the <a href="https://uscis.gov/I-9" target="_blank" rel="noopener">USCIS I-9 page</a>.</p>
  <div class="secnote"><b>Returning completed forms:</b> these forms contain Social Security and bank account numbers. Upload them through our <a href="https://mayoloassociatesllc.taxdome.com" target="_blank" rel="noopener">secure client portal</a> or hand them to your employer. Please never email them.</div>
+</div></div>
+<div class="band"><div class="wrap">
+ <h2>Client Authorization to Release Information</h2>
+ <p>Use this form when you want us to share your tax return information with someone else, such as a lender, a financial advisor or another firm.</p>
+ <div class="forms">
+  <a href="forms/client-authorization.pdf" target="_blank" rel="noopener"><b>Client Authorization to Release Information (fillable PDF)</b><span>Name who should receive your information, what may be shared, why, and for how long. Type into it on a computer, then print, sign and return it to us through the secure client portal.</span><em>Open PDF ↗</em></a>
+ </div>
 </div></div>
 </section>
 
@@ -280,8 +286,8 @@ nav.main{align-items:center}nav.main>a,.dd>a{display:block;line-height:1.5}.dd{p
   <div><h3>Watch for IRS impersonators</h3><p>The IRS usually makes first contact by mail, not by phone call, text or social media. If in doubt, call us before you respond.</p></div>
  </div>
  <h2 style="margin-top:40px">Our commitment</h2>
- <p>We maintain a written information security program designed to meet the requirements that apply to tax and accounting professionals, including IRS guidance and the FTC Safeguards Rule. Our full privacy policy is linked below.</p>
- <p>Read our <a href="#terms">Terms &amp; Conditions</a>. Privacy policy text to be added before launch.</p>
+ <p>We maintain a written information security program designed to meet the requirements that apply to tax and accounting professionals, including IRS guidance and the FTC Safeguards Rule.</p>
+ <p>Read our <a href="#privacy">Privacy Policy</a> and our <a href="#terms">Terms &amp; Conditions</a>.</p>
 </div></div>
 </section>
 
@@ -318,7 +324,53 @@ nav.main{align-items:center}nav.main>a,.dd>a{display:block;line-height:1.5}.dd{p
  <p>Reply HELP for assistance.</p>
  <p>Consent to receive SMS/text messages is not a condition of purchasing or receiving services from Mayolo &amp; Associates LLC.</p>
  <p><b>No mobile opt-in information or text message consent will be shared with third parties or affiliates for marketing or promotional purposes.</b></p>
- <p>For additional information concerning our privacy practices, please review this Privacy Policy or contact Mayolo &amp; Associates LLC using the contact information provided above.</p>
+ <p>For additional information concerning our privacy practices, please review our <a href="#privacy">Privacy Policy</a> or contact Mayolo &amp; Associates LLC using the contact information provided above.</p>
+</div></div>
+</section>
+<!-- PRIVACY -->
+<section data-page="privacy">
+<div class="band ph"><div class="wrap"><h1>Privacy Policy</h1><p>Mayolo &amp; Associates LLC · 795 Morgantown Rd, Uniontown, PA 15401 · (724) 439-3455</p></div></div>
+<div class="band"><div class="wrap terms">
+ <p><b>Effective date:</b> December 21, 2026</p>
+ <p>Mayolo &amp; Associates LLC ("we," "us") is a certified public accounting firm. Protecting the information you trust us with is part of our professional duty. This policy explains what we collect, how we use and protect it, and when we share it. It covers our services and this website.</p>
+
+ <h2>Information we collect</h2>
+ <p><b>From you:</b> information you give us to do your work. This includes names, addresses, phone numbers and email addresses, Social Security or tax identification numbers, income, payroll, bank and financial records, tax documents, and business records.</p>
+ <p><b>From others, with your permission:</b> for example, IRS and state tax transcripts, information from your bank, payroll provider or bookkeeping software, and information from your other advisers.</p>
+ <p><b>From this website:</b> this site has no forms and does not set its own cookies or run analytics. Like any website, our hosting provider (Cloudflare) processes basic technical data such as IP addresses to deliver and protect the site. The site also loads fonts from Google Fonts, which receives your IP address when the page loads.</p>
+
+ <h2>How we use your information</h2>
+ <p>We use your information to provide the services you engage us for: tax preparation and planning, bookkeeping, payroll, and advisory work. We also use it to communicate with you, bill for our services, and meet our legal and professional obligations.</p>
+ <p><b>Tax return information.</b> We use and disclose tax return information only as federal law allows, under Internal Revenue Code §7216 and its regulations. Any other use or disclosure requires your written consent in the form those rules require.</p>
+
+ <h2>When we share information</h2>
+ <p><b>We do not sell your information, and we do not share it with anyone for their own marketing.</b> We share nonpublic personal information only as the law permits, such as:</p>
+ <ul>
+  <li>with you, and with people you authorize us to share it with;</li>
+  <li>with service providers who help us do your work, such as our secure client portal, tax and accounting software, payment processor, and cloud storage providers. Each one is bound to keep your information confidential and to use it only for our services;</li>
+  <li>with the IRS and state and local tax agencies, when filing returns or responding on your behalf;</li>
+  <li>for professional obligations, such as a confidential peer review of our firm's quality;</li>
+  <li>when required by law, a subpoena, or a court order.</li>
+ </ul>
+ <p>Because we share information only in these ways, there is nothing you need to opt out of. If our practices change, we will notify you before any new sharing.</p>
+
+ <h2>Text messages</h2>
+ <p>If you agree to receive text messages from us, we use your mobile number only for client-service messages. <b>No mobile opt-in information or text message consent will be shared with third parties or affiliates for marketing or promotional purposes.</b> See our <a href="#terms">SMS Terms &amp; Conditions</a>.</p>
+
+ <h2>How we protect your information</h2>
+ <p>We maintain a written information security program designed to meet the FTC Safeguards Rule and IRS guidance for tax professionals. Measures include encrypted file exchange through our secure client portal, multi-factor authentication, restricted access on a need-to-know basis, staff training, and secure disposal of records we no longer need. <a href="#security">Read how to protect yourself from scams</a>.</p>
+
+ <h2>If a breach occurs</h2>
+ <p>If unauthorized access to your personal information occurs, we will notify you, and the government agencies that must be told, as required by federal and Pennsylvania law.</p>
+
+ <h2>How long we keep information</h2>
+ <p>We keep records only as long as we need them for your engagement and to meet legal, tax and professional requirements. After that, we dispose of them securely.</p>
+
+ <h2>Children's information</h2>
+ <p>Our website and services are not directed to children under 13. We do not knowingly collect personal information online from children.</p>
+
+ <h2>Changes and questions</h2>
+ <p>We may update this policy and will post the new version here with its effective date. If you have questions about your privacy, call us at (724) 439-3455, write to us at 795 Morgantown Rd, Uniontown, PA 15401, or <a href="https://mayoloassociatesllc.taxdome.com" target="_blank" rel="noopener">message us through the client portal</a>.</p>
 </div></div>
 </section>
 </main>
@@ -332,9 +384,9 @@ footer .fine{grid-column:1/-1;border-top:1px solid #ffffff22;padding-top:18px;fo
 <footer class="band"><div class="wrap">
  <div><h3>Mayolo &amp; Associates LLC</h3><p>Office and mailing address:<br>795 Morgantown Rd, Uniontown, PA 15401<br>Phone (724) 439-3455 · Fax (724) 871-1665</p></div>
  <div><h3>Firm</h3><a href="#services">What we do</a><a href="#industries">Industries</a><a href="#about">Who we are</a><a href="#careers">Careers</a></div>
- <div><h3>Clients</h3><a href="#client-center">Client center</a><a href="#resources">Resources</a><a href="#security">Security &amp; privacy</a><a href="https://secure.cpacharge.com/pages/mayolocpa/payments" target="_blank" rel="noopener">Pay your invoice</a><a href="#contact">Contact</a></div>
+ <div><h3>Clients</h3><a href="#client-center">Client center</a><a href="#resources">Resources</a><a href="#security">Security &amp; privacy</a><a href="#privacy">Privacy policy</a><a href="#terms">Terms &amp; Conditions</a><a href="https://secure.cpacharge.com/pages/mayolocpa/payments" target="_blank" rel="noopener">Pay your invoice</a><a href="#contact">Contact</a></div>
  <div><h3>Memberships</h3><a href="https://www.aicpa-cima.com">AICPA</a><a href="https://www.picpa.org">Pennsylvania Institute of CPAs</a></div>
- <div class="fine">© 2026 Mayolo &amp; Associates LLC · <a href="#terms" style="display:inline">Terms &amp; Conditions</a> · Privacy Policy (to be added). Information on this site is general and isn't tax or legal advice for your situation.</div>
+ <div class="fine">© 2026 Mayolo &amp; Associates LLC · <a href="#terms" style="display:inline">Terms &amp; Conditions</a> · <a href="#privacy" style="display:inline">Privacy Policy</a>. Information on this site is general and isn't tax or legal advice for your situation.</div>
 </div></footer>
 
 <script>
@@ -350,14 +402,14 @@ const client=[
 ];
 const ddHTML=`<div class="dd"><a href="#client-center" data-to="client-center">Client Center</a><div class="menu">${client.map(c=>`<a href="${c[2]}" target="_blank" rel="noopener">${c[0]}</a>`).join('')}</div></div>`;
 document.getElementById('nav').innerHTML=pages.map(([id,t])=>id==='client-center'?ddHTML:`<a href="#${id}" data-to="${id}">${t}</a>`).join('');
-document.getElementById('mnav').innerHTML=pages.map(([id,t])=>`<a href="#${id}" data-to="${id}">${t}</a>`).join('')+'<a href="#terms">Terms &amp; Conditions</a>';
+document.getElementById('mnav').innerHTML=pages.map(([id,t])=>`<a href="#${id}" data-to="${id}">${t}</a>`).join('')+'<a href="#privacy">Privacy Policy</a><a href="#terms">Terms &amp; Conditions</a>';
 
 const svc=[
  ["Advice","services","A personal relationship that goes beyond transactions: planning, cash flow and decisions with a CPA in your corner. We help you understand where your business stands today and map out where you want it to go.",["Starting a new business: setup, registrations and first-year planning","Choosing or changing your entity type, such as LLC, S corporation or partnership","Strategic planning and goal setting","Budgets, financial projections and forecasts","Cash flow management, so you know what's coming in and going out","Key performance measures that show how the business is really doing","Plain-English reviews of your financial statements","Reviewing internal controls to protect against errors and theft","Getting ready for a bank loan or other financing","Tax-saving strategies, including home office and vehicle deductions","Succession and exit planning","Year-round check-ins, not just at tax time"]],
+ ["Tax","services","Tax work that saves you time and money, with planning before year-end, not just filing after it.",["Business returns: partnerships, S corporations, C corporations","Individual returns for owners and families","Year-round tax planning","All state and local taxes","IRS and state notice support"]],
  ["Bookkeeping","services","We take the books off your hands, so your numbers are current, accurate and ready when you need them.",["Monthly bookkeeping in QuickBooks Online","Bank and credit card reconciliations","Receipt capture with Dext","Bill payment workflows with BILL","Monthly financial statements"]],
  ["Payroll","services","Payroll made effortless: paychecks on time and filings handled correctly.",["Payroll processing with ADP Run","Federal, state and local payroll tax filings","W-2s and 1099s","New hire and onboarding support","State and local earned income tax"]],
- ["Personal & family planning","services","Business owners' personal finances and their business are closely tied. We help you plan for both, with your tax picture in mind.",["Personal financial and tax planning","Retirement planning, including retirement plans for business owners","Estate and gift tax planning, coordinated with your attorney","Planning for major life events: a home, education, a new family member"],1],
- ["Tax","services","Tax work that saves you time and money, with planning before year-end, not just filing after it.",["Business returns: partnerships, S corporations, C corporations","Individual returns for owners and families","Year-round tax planning","All state and local taxes","IRS and state notice support"]]
+ ["Personal & family planning","services","Business owners' personal finances and their business are closely tied. We help you plan for both, with your tax picture in mind.",["Personal financial and tax planning","Retirement planning, including retirement plans for business owners","Estate and gift tax planning, coordinated with your attorney","Planning for major life events: a home, education, a new family member"],1]
 ];
 document.getElementById('svcTiles').innerHTML=svc.filter(s=>!s[4]).map(s=>`<a href="#services"><b>${s[0]}</b><span>${s[2]}</span></a>`).join('');
 document.getElementById('svcList').innerHTML=svc.map(s=>`<div class="sv"><div><h2>${s[0].replace('&','&amp;')}</h2></div><div><p>${s[2]}</p><ul>${s[3].map(x=>`<li>${x}</li>`).join('')}</ul></div></div>`).join('');
@@ -371,8 +423,8 @@ const ind=[
 document.getElementById('indChips').innerHTML=ind.map(i=>`<a href="#industries">${i[0].replace('&','&amp;')}</a>`).join('');
 document.getElementById('indList').innerHTML=ind.map(i=>`<div><h3>${i[0].replace('&','&amp;')}</h3><p>${i[1]}</p></div>`).join('');
 
-const team=[["Accountant"],["Accountant"],["Bookkeeper"],["Bookkeeper"],["Bookkeeper"]];
-document.getElementById('team').innerHTML=team.map(t=>`<div class="card blank"><div class="av">+</div><div><h3>Name to add</h3><div class="ttl">${t[0]}</div><p>Short bio and photo to add.</p></div></div>`).join('')+
+const team=[["Mary Daniels","Accountant","mary-daniels"],["Jodi Hall","Accountant","jodi-hall"],["Susan Coleman","Tax Bookkeeper","susan-coleman"],["Nicole Kelley","Bookkeeper &amp; Payroll Manager","nicole-kelley"]];
+document.getElementById('team').innerHTML=team.map(([n,t,img])=>`<div class="card">${img?`<img class="av" src="team/${img}.jpg" alt="${n}" width="72" height="72" loading="lazy">`:`<div class="av" aria-hidden="true">${n.split(' ').map(w=>w[0]).join('')}</div>`}<div><h3>${n}</h3><div class="ttl">${t||'Title to add'}</div></div></div>`).join('')+
  `<div class="card"><div class="av">CPA</div><div><h3>This could be you</h3><div class="ttl">Certified Public Accountant</div><p><a href="#careers">See the opening</a></p></div></div>`;
 
 document.getElementById('clientLinks').innerHTML=client.map(c=>`<a href="${c[2]}" target="_blank" rel="noopener" class="${c[3]?'main':''}"><b>${c[0]}</b><span>${c[1]}</span></a>`).join('');
