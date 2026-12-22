@@ -423,7 +423,7 @@ const ind=[
 document.getElementById('indChips').innerHTML=ind.map(i=>`<a href="#industries">${i[0].replace('&','&amp;')}</a>`).join('');
 document.getElementById('indList').innerHTML=ind.map(i=>`<div><h3>${i[0].replace('&','&amp;')}</h3><p>${i[1]}</p></div>`).join('');
 
-const team=[["Mary Daniels","Accountant","mary-daniels"],["Jodi Hall","Accountant","jodi-hall"],["Susan Coleman","Tax Bookkeeper","susan-coleman"],["Nicole Kelley","Bookkeeper &amp; Payroll Manager","nicole-kelley"]];
+const team=[["Mary Daniels","Accountant","mary-daniels"],["Jodi Hall","Accountant","jodi-hall"],["Emily Moore","Accountant","emily-moore"],["Susan Coleman","Tax Bookkeeper","susan-coleman"],["Nicole Kelley","Bookkeeper &amp; Payroll Manager","nicole-kelley"]];
 document.getElementById('team').innerHTML=team.map(([n,t,img])=>`<div class="card">${img?`<img class="av" src="team/${img}.jpg" alt="${n}" width="72" height="72" loading="lazy">`:`<div class="av" aria-hidden="true">${n.split(' ').map(w=>w[0]).join('')}</div>`}<div><h3>${n}</h3><div class="ttl">${t||'Title to add'}</div></div></div>`).join('')+
  `<div class="card"><div class="av">CPA</div><div><h3>This could be you</h3><div class="ttl">Certified Public Accountant</div><p><a href="#careers">See the opening</a></p></div></div>`;
 
